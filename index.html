@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedScientia — медицина от тела до молекулы</title>
+  <meta name="description"
+    content="MedScientia — медицинское образование, книги, фильмы и технологии из Узбекистана. Пройдите путь от тела человека до молекулы ДНК.">
+  <meta property="og:title" content="MedScientia — медицина от тела до молекулы">
+  <meta property="og:description" content="Книги, медицинские фильмы и учебные технологии из Узбекистана.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/icon.png">
+  <link rel="preload" href="assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <a href="#lab" class="skip">Пропустить погружение</a>
+
+  <header id="top">
+    <div class="wrap bar">
+      <a href="#dive" class="brand">
+        <span class="mark">
+          <img src="assets/img/icon.png" alt="" width="44" height="44" class="mark-blue">
+          <img src="assets/img/logo_white.png" alt="" width="44" height="44" class="mark-white">
+        </span>
+        MedScientia
+      </a>
+      <nav aria-label="Разделы" class="main-nav">
+        <a class="nav-link" href="#lab">Опыт</a>
+        <a class="nav-link" href="#work">Направления</a>
+        <a class="nav-link" href="#films">Фильмы</a>
+        <a class="nav-link" href="#books">Книги</a>
+      </nav>
+      <div class="bar-end">
+        <div class="langs" role="group" aria-label="Язык сайта"><a href="index.html" lang="ru" hreflang="ru"
+            title="Русский" aria-current="true">RU</a><a href="uz/index.html" lang="uz" hreflang="uz"
+            title="Oʻzbekcha">UZ</a><a href="en/index.html" lang="en" hreflang="en" title="English">EN</a></div>
+        <a href="https://t.me/MedScientia" target="_blank" rel="noopener" class="tg">Telegram</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ───────────── Погружение ───────────── -->
+    <section id="dive" aria-label="Погружение от тела до ДНК">
+      <div id="stage">
+        <canvas id="lens" aria-hidden="true"></canvas>
+
+        <div class="wrap panels">
+
+          <article class="panel panel-dark" data-level="0">
+            <h1>От&nbsp;тела человека до&nbsp;молекулы ДНК</h1>
+            <p class="lead">MedScientia делает медицинские книги, фильмы и&nbsp;учебные технологии в&nbsp;Узбекистане.
+              Листайте вниз: увеличение вырастет в&nbsp;850&nbsp;миллионов раз.</p>
+            <a href="#lab" data-go="1" class="btn">Начать погружение</a>
+          </article>
+
+          <article class="panel" data-level="1">
+            <h2 class="lvl">Сердце</h2>
+            <p class="size">12&nbsp;см</p>
+            <p class="fact">Длина сердца взрослого по&nbsp;классическому учебнику Грея; у&nbsp;Сапина 14–16&nbsp;см.
+              Мышцу сердца питают коронарные артерии: они ветвятся прямо на&nbsp;его поверхности.</p>
+          </article>
+
+          <article class="panel" data-level="2">
+            <h2 class="lvl">Артерия</h2>
+            <p class="size">3,7&nbsp;мм</p>
+            <p class="fact">Средний диаметр начала передней межжелудочковой артерии. Здесь она разрезана вдоль: внутри
+              движутся эритроциты.</p>
+          </article>
+
+          <article class="panel" data-level="3">
+            <h2 class="lvl">Клетка</h2>
+            <p class="size">100&nbsp;мкм</p>
+            <p class="fact">От&nbsp;100 до&nbsp;150&nbsp;мкм в&nbsp;длину бывает одна мышечная клетка сердца. Между
+              клетками проходит капилляр, такой узкий, что эритроциты идут по&nbsp;нему друг за&nbsp;другом.</p>
+          </article>
+
+          <article class="panel" data-level="4">
+            <h2 class="lvl">ДНК</h2>
+            <p class="size">2&nbsp;нм</p>
+            <p class="fact">Ширина двойной спирали. Бирюзовый белок на&nbsp;ней&nbsp;— p53. Он останавливает деление
+              клетки, если ДНК повреждена.</p>
+          </article>
+
+          <article class="panel panel-dark" data-level="5">
+            <h2 class="h-end">Знания для будущего медицины</h2>
+            <p class="lead">Мы соединяем все эти уровни в&nbsp;книгах, фильмах и&nbsp;приложениях, чтобы студент видел
+              медицину целиком, а&nbsp;не&nbsp;по&nbsp;отдельным предметам.</p>
+          </article>
+
+          <nav id="levels" aria-label="Уровни увеличения">
+            <div class="stops">
+              <button type="button" class="stop" data-go="0">Тело</button>
+              <button type="button" class="stop" data-go="1">Сердце</button>
+              <button type="button" class="stop" data-go="2">Артерия</button>
+              <button type="button" class="stop" data-go="3">Клетка</button>
+              <button type="button" class="stop" data-go="4">ДНК</button>
+            </div>
+            <p id="zoom" aria-hidden="true">×1</p>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Опыт ───────────── -->
+    <section id="lab" data-ground="#FFD2C4" data-tone="wine" class="on-flesh">
+      <div class="wrap section">
+        <div class="intro">
+          <h2 class="h-sec">Закройте артерию и&nbsp;посмотрите, что&nbsp;станет с&nbsp;сердцем</h2>
+          <p>Так мы объясняем болезнь: не&nbsp;определением, а&nbsp;причиной и&nbsp;следствием. Двигайте ползунок
+            и&nbsp;следите за&nbsp;двумя окнами сразу.</p>
+        </div>
+
+        <div class="lab">
+          <div class="lab-view">
+            <figure class="lab-a">
+              <canvas id="labA" width="1200" height="1200" role="img"
+                aria-label="Коронарная артерия в продольном разрезе"></canvas>
+            </figure>
+            <figure class="lab-m">
+              <canvas id="labM" width="800" height="800" role="img"
+                aria-label="Клетки мышцы сердца ниже этого участка артерии"></canvas>
+            </figure>
+            <p class="lab-cap lab-cap-a">Коронарная артерия</p>
+            <p class="lab-cap lab-cap-m">Мышца сердца ниже по&nbsp;течению</p>
+          </div>
+
+          <div>
+            <div aria-live="polite" class="lab-text">
+              <h3 id="labTitle">Кровоток свободен</h3>
+              <p id="labText">Эритроциты проходят по&nbsp;артерии без препятствий, мышца получает кислород.</p>
+            </div>
+            <label for="labRange" class="lab-label">Просвет артерии</label>
+            <input id="labRange" type="range" min="0" max="100" value="38" step="1">
+            <div class="lab-ends"><span>Открыт</span><span>Закрыт</span></div>
+          </div>
+        </div>
+
+        <p class="lab-note">Разрыв бляшки&nbsp;— самая частая причина инфаркта, но не&nbsp;единственная: бывают эрозия
+          бляшки, спазм и&nbsp;расслоение артерии. Цвета условные, время ускорено. Источники: Falk et&nbsp;al., European
+          Heart Journal, 2013; Libby et&nbsp;al., Circulation Research, 2019. При подозрении на&nbsp;инфаркт сразу
+          звоните&nbsp;<a href="tel:103" class="link">103</a>.</p>
+      </div>
+    </section>
+
+    <!-- ───────────── Направления ───────────── -->
+    <section id="work" data-ground="#ffffff" data-tone="ink" class="on-white">
+      <div class="wrap section works">
+        <div>
+          <h2 class="h-sec">Чем мы занимаемся</h2>
+          <ul id="workList">
+            <li class="work is-on" data-img="edu">
+              <img class="work-dot" src="assets/img/dir_edu.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Образование</h3>
+                <p>Конспекты, карточки и&nbsp;тесты для школьников и&nbsp;студентов-медиков. Темы берём из&nbsp;учебного
+                  плана, поэтому материал совпадает с&nbsp;занятием.</p>
+              </div>
+            </li>
+            <li class="work" data-img="pub">
+              <img class="work-dot" src="assets/img/dir_pub.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Издательство</h3>
+                <p>Учебные пособия по&nbsp;анатомии и&nbsp;Международный медицинский атлас с&nbsp;собственной <span
+                    class="nowrap">3D-графикой</span>.</p>
+              </div>
+            </li>
+            <li class="work" data-img="tech">
+              <img class="work-dot" src="assets/img/dir_tech.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Технологии</h3>
+                <p>Образовательная платформа, приложения и&nbsp;инструменты с&nbsp;искусственным интеллектом. Сейчас
+                  в&nbsp;разработке.</p>
+              </div>
+            </li>
+            <li class="work" data-img="res">
+              <img class="work-dot" src="assets/img/dir_res.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Наука</h3>
+                <p>Исследовательские работы, публикации и&nbsp;научное сотрудничество студентов и&nbsp;преподавателей.
+                </p>
+              </div>
+            </li>
+            <li class="work" data-img="com">
+              <img class="work-dot" src="assets/img/dir_com.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Сообщество</h3>
+                <p>Студенты-медики, преподаватели и&nbsp;специалисты, которые делают проект вместе.</p>
+              </div>
+            </li>
+            <li class="work" data-img="med">
+              <img class="work-dot" src="assets/img/dir_med.webp" alt="" loading="lazy" width="96" height="96">
+              <div>
+                <h3>Медиа</h3>
+                <p>Медицинские фильмы и&nbsp;3D-анимация. Все сцены на&nbsp;этой странице сделаны нами.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="work-side" aria-hidden="true">
+          <div id="workLens"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Фильмы ───────────── -->
+    <section id="films" data-ground="#1D56C1" data-tone="white" class="on-brand">
+      <div class="wrap section">
+        <div class="intro">
+          <h2 class="h-sec">Фильмы о&nbsp;том, чего не&nbsp;видно глазом</h2>
+          <p>Каждую сцену моделируем сами, каждую фразу диктора сверяем с&nbsp;источником. Первые фильмы готовятся
+            к&nbsp;выходу в&nbsp;Telegram.</p>
+        </div>
+        <div class="reel">
+          <figure class="film">
+            <video src="assets/film/infarct.mp4" poster="assets/film/infarct.webp" muted loop playsinline preload="none"
+              aria-label="Сердце в разрезе, 3D-анимация"></video>
+            <figcaption>
+              <h3>Инфаркт миокарда</h3>
+              <p>Почему важна каждая минута</p>
+            </figcaption>
+          </figure>
+          <figure class="film">
+            <video src="assets/film/tumour.mp4" poster="assets/film/tumour.webp" muted loop playsinline preload="none"
+              aria-label="Т-лимфоцит и опухолевая клетка, 3D-анимация"></video>
+            <figcaption>
+              <h3>Опухоли</h3>
+              <p>Как одна клетка становится опухолью</p>
+            </figcaption>
+          </figure>
+          <figure class="film">
+            <video src="assets/film/alcohol.mp4" poster="assets/film/alcohol.webp" muted loop playsinline preload="none"
+              aria-label="Синапс нервных клеток, 3D-анимация"></video>
+            <figcaption>
+              <h3>Алкоголь</h3>
+              <p>Что он делает внутри вас</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Книги ───────────── -->
+    <section id="books" data-ground="#F2C94C" data-tone="ink" class="on-gold">
+      <div class="wrap section">
+        <div class="intro">
+          <h2 class="h-sec">Анатомия в&nbsp;трёх томах</h2>
+          <p>45&nbsp;тем на&nbsp;746&nbsp;страницах, по&nbsp;одному тому на&nbsp;семестр. Рукопись закончена и&nbsp;ждёт
+            рецензии преподавателя. До&nbsp;неё мы не&nbsp;называем книгу готовой.</p>
+        </div>
+        <div class="shelf">
+          <figure class="book">
+            <div class="book-3d"><img src="assets/img/cover_1.webp" alt="Обложка первого тома: мышцы и скелет"
+                loading="lazy" width="640" height="904"></div>
+            <figcaption>
+              <h3>Том I</h3>
+              <p>Кости, соединения и&nbsp;мышцы. 296&nbsp;страниц</p>
+            </figcaption>
+          </figure>
+          <figure class="book">
+            <div class="book-3d"><img src="assets/img/cover_2.webp" alt="Обложка второго тома: сердце" loading="lazy"
+                width="640" height="904"></div>
+            <figcaption>
+              <h3>Том II</h3>
+              <p>Внутренние органы, сердце и&nbsp;сосуды. 241&nbsp;страница</p>
+            </figcaption>
+          </figure>
+          <figure class="book">
+            <div class="book-3d"><img src="assets/img/cover_3.webp" alt="Обложка третьего тома: нервная система"
+                loading="lazy" width="640" height="904"></div>
+            <figcaption>
+              <h3>Том III</h3>
+              <p>Нервная система и&nbsp;органы чувств. 209&nbsp;страниц</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Проверка ───────────── -->
+    <section id="trust" data-ground="#ffffff" data-tone="ink" class="on-white">
+      <div class="wrap section">
+        <h2 class="h-sec h-narrow">Каждую фразу можно проверить</h2>
+        <dl class="rules">
+          <div>
+            <dt>У&nbsp;факта есть источник</dt>
+            <dd>Учебник, научная статья или клиническая рекомендация. Спорные места отмечаем отдельно,
+              а&nbsp;не&nbsp;сглаживаем.</dd>
+          </div>
+          <div>
+            <dt>У&nbsp;картинки есть лицензия</dt>
+            <dd>Рисуем и&nbsp;моделируем сами или берём открытые материалы с&nbsp;указанием авторов. Медицинские
+              изображения не&nbsp;генерируем нейросетью.</dd>
+          </div>
+          <div>
+            <dt>У&nbsp;книги есть рецензент</dt>
+            <dd>Последнее слово за&nbsp;преподавателем. Пока его нет, работа остаётся рукописью.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────── Присоединиться ───────────── -->
+    <section id="join" data-ground="#9E1B1F" data-tone="white" class="on-blood">
+      <div class="wrap join">
+        <div class="join-text">
+          <h2 class="h-sec">Учитесь с&nbsp;нами или делайте MedScientia вместе с&nbsp;нами</h2>
+          <p>Студентам&nbsp;— конспекты и&nbsp;фильмы. Преподавателям&nbsp;— рецензирование и&nbsp;соавторство.
+            Университетам и&nbsp;клиникам&nbsp;— совместные проекты. Всё начинается с&nbsp;канала.</p>
+          <a href="https://t.me/MedScientia" target="_blank" rel="noopener" class="btn btn-light">Открыть
+            t.me/MedScientia</a>
+        </div>
+        <div class="join-lens"><img src="assets/dive/l/heart_01.webp" alt="3D-модель сердца с коронарными артериями"
+            loading="lazy" width="820" height="820"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-ground="#0B1F4B" data-tone="white" class="on-deep">
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <img src="assets/img/logo_white.png" alt="Логотип MedScientia" width="72" height="72">
+        <p><strong>MedScientia</strong><br>Медицинское образование и&nbsp;наука. Узбекистан<br><a class="link"
+            href="https://t.me/MedScientia" target="_blank" rel="noopener">t.me/MedScientia</a></p>
+      </div>
+      <div class="foot-notes">
+        <p>Материалы сайта учебные и&nbsp;не&nbsp;заменяют консультацию врача.</p>
+        <p>Анатомические 3D-модели: Z-Anatomy и&nbsp;BodyParts3D, <a class="link"
+            href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank"
+            rel="noopener">CC&nbsp;BY-SA&nbsp;4.0</a>, изменены MedScientia. Изображения на&nbsp;их основе доступны
+          на&nbsp;тех&nbsp;же условиях. Кора мозга на&nbsp;обложке третьего тома: Brainder, <a class="link"
+            href="https://creativecommons.org/licenses/by-sa/3.0/deed.ru" target="_blank"
+            rel="noopener">CC&nbsp;BY-SA&nbsp;3.0</a>. Шрифт Manrope, SIL&nbsp;OFL&nbsp;1.1.</p>
+        <p>© 2026 MedScientia</p>
+        <div class="langs" role="group" aria-label="Язык сайта"><a href="index.html" lang="ru" hreflang="ru"
+            title="Русский" aria-current="true">RU</a><a href="uz/index.html" lang="uz" hreflang="uz"
+            title="Oʻzbekcha">UZ</a><a href="en/index.html" lang="en" hreflang="en" title="English">EN</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script id="texts" type="application/json">
+{
+  "base": "",
+  "locale": "ru-RU",
+  "labels": ["1,7 м", "12 см", "3,7 мм", "100 мкм", "2 нм"],
+  "stages": [
+    ["Кровоток свободен", "Эритроциты проходят по артерии без препятствий, мышца получает кислород."],
+    ["Растёт бляшка", "Годами в стенке артерии может расти атеросклеротическая бляшка. Просвет сужается, но кровь ещё проходит."],
+    ["Покрышка бляшки рвётся", "Кровь отвечает на разрыв как на рану: к этому месту прилипают тромбоциты."],
+    ["Растёт тромб", "Тромбоциты и эритроциты, скреплённые нитями фибрина, заполняют просвет."],
+    ["Артерия закрыта", "Мышце ниже тромба не хватает кислорода. Это ишемия. Если кровоток быстро не вернуть, клетки начнут погибать: это инфаркт."]
+  ]
+}
+</script>
+  <script src="main.js"></script>
+</body>
+
+</html>
