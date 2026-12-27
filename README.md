@@ -37,3 +37,4 @@
 - Ширина двойной спирали ДНК около 2 нм: Cooper, The Cell, NCBI Bookshelf, https://www.ncbi.nlm.nih.gov/books/NBK9944/ (сверено по выдержке из поиска).
 
 Преподаватель тексты сайта не проверял.# atajan
+# atajan
